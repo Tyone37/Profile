@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Nguyễn Thanh Tú — sinh viên CNTT năm 4 tại Đại học Quy Nhơn, định hướng Web Developer. Khám phá POS-Supermarket và StudyTask.">
+  <meta name="theme-color" content="#f7f9f7">
+  <title>Nguyễn Thanh Tú · Web Developer Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i="skip">Đến nội dung</a>
+  <header class="header wrap">
+    <a class="wordmark" href="#home" aria-label="Nguyễn Thanh Tú — Home"><span class="brand-symbol">t.</span><span>thanh<span class="muted">tú</span></span></a>
+    <nav aria-label="Main navigation"><a href="#about" data-i="navAbout">Giới thiệu</a><a href="#projects" data-i="navProjects">Dự án</a><a href="#skills" data-i="navSkills">Công nghệ</a><a href="#contact" data-i="navContact">Kết nối</a></nav>
+    <div class="tools"><button id="language" aria-label="Switch to English">EN</button><button id="theme" aria-label="Đổi giao diện sáng/tối"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.6 13a8.7 8.7 0 0 1-9.5-9.5A8.7 8.7 0 1 0 20.6 13Z"/></svg></button><a class="nav-github" href="https://github.com/Tyone37" target="_blank" rel="noopener">GitHub</a></div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="tiny-line"></span><span data-i="heroLabel">WEB DEVELOPER · PERSONAL PORTFOLIO</span></div>
+        <h1 data-i="heroTitle">Nguyễn<br>Thanh Tú<span>.</span></h1>
+        <p class="hero-tagline" data-i="heroTagline">Xây dựng web. Học qua từng dự án.</p>
+        <p class="hero-description" data-i="heroDescription">Sinh viên năm 4 ngành Công nghệ thông tin tại Đại học Quy Nhơn. Mình đang tìm cơ hội ở vị trí Web Developer, với nền tảng Java, JavaScript và cơ sở dữ liệu.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects" data-i="viewProjects">Khám phá dự án</a><a class="text-link" href="mailto:tunguyen01022005@gmail.com" data-i="heroContact">Liên hệ với mình</a></div>
+        <div class="hero-foot"><span class="mini-code">&lt;/&gt;</span><span data-i="heroFoot">Code có cấu trúc. Sản phẩm có mục đích.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Minh họa hai dự án POS-Supermarket và StudyTask" role="img">
+        <div class="art-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="art-label">BUILD. LEARN. REPEAT.</span>
+        <div class="profile-tile"><span class="tile-top">NGUYEN THANH TU / TYONE37</span><span class="giant-t">t<span>.</span></span><span class="tile-bottom">Learning by building for the web</span></div>
+        <div class="floating-note note-pos"><span class="note-icon">▦</span><div><b>POS-Supermarket</b><span>Java · Spring Boot</span></div><span class="note-check">✓</span></div>
+        <div class="floating-note note-study"><span class="note-icon">✓</span><div><b>StudyTask</b><span>Angular · Express</span></div><span class="note-check">✓</span></div>
+        <div class="code-note"><span class="code-comment">// a little better, every day</span><br><span class="code-key">const</span> nextStep = <span class="code-value">"build"</span>;</div>
+        <span class="art-plus plus-one">+</span><span class="art-plus plus-two">+</span>
+      </div>
+    </section>
+    <div class="stack-strip"><div class="wrap strip-content"><span class="strip-label" data-i="stripLabel">CÔNG NGHỆ TRONG DỰ ÁN</span><span>Java</span><span>Spring Boot</span><span>TypeScript</span><span>Angular</span><span>Express</span><span>MySQL</span></div></div>
+    <section class="projects wrap section" id="projects">
+      <div class="section-head"><div><p class="eyebrow" data-i="projectLabel">SELECTED WORK</p><h2 data-i="projectTitle">Dự án kể câu chuyện.</h2></div><p data-i="projectIntro">Hai bài toán khác nhau.<br>Cùng một cách học qua thực hành.</p></div>
+      <article class="project project-pos">
+        <div class="project-visual pos-visual"><div class="browser-mock"><div class="mock-bar"><span></span><span></span><span></span><b>POS / WORKSPACE</b></div><div class="pos-ui"><aside><strong>pos<span>.</span></strong><span class="selected">▦ &nbsp; Bán hàng</span><span>▤ &nbsp; Sản phẩm</span><span>▧ &nbsp; Hóa đơn</span></aside><div class="pos-body"><div class="mock-heading">Quầy bán hàng <span>Ca đang mở</span></div><div class="mock-search">⌕ &nbsp; Tìm sản phẩm hoặc mã vạch</div><div class="product-grid"><div><span class="product-shape bottle"></span><b>Nước uống</b><small>12.000đ</small></div><div><span class="product-shape carton"></span><b>Sữa tươi</b><small>32.000đ</small></div><div><span class="product-shape packet"></span><b>Bánh quy</b><small>25.000đ</small></div></div><div class="mock-total"><span>Tổng thanh toán</span><b>69.000đ</b></div><div class="mock-checkout">Thanh toán</div></div></div></div><span class="visual-caption" data-i="illustration">Minh họa giao diện · không phải ảnh chụp sản phẩm</span></div>
+        <div class="project-copy"><div class="project-kicker"><span data-i="businessApp">DỰ ÁN CỘNG TÁC</span><span>JAVA / WEB</span></div><h3>POS-Supermarket<span class="title-dot">.</span></h3><p data-i="posDescription">Hệ thống bán hàng siêu thị. Mình phụ trách các tính năng quản lý sản phẩm, quản lý ca làm việc và phân quyền người dùng.</p><ul class="project-highlights"><li data-i="posFeature1">Quản lý sản phẩm</li><li data-i="posFeature2">Quản lý ca làm việc</li><li data-i="posFeature3">Phân quyền theo vai trò người dùng</li></ul><div class="tags"><span>Spring Boot</span><span>Spring Security</span><span>MySQL</span><span>Thymeleaf</span></div><div class="project-links"><button class="text-link" data-project="pos" data-i="caseStudy">Tìm hiểu dự án</button><a href="https://github.com/Tyone37/POS-Supermarket" target="_blank" rel="noopener" class="source-link">GitHub</a></div></div>
+      </article>
+      <article class="project project-study">
+        <div class="project-visual study-visual"><div class="study-sheet"><div class="study-top"><span class="study-logo">✓</span><b>StudyTask</b><span class="study-avatar">T</span></div><div class="study-content"><span class="study-overline">A LITTLE PROGRESS, EVERY DAY</span><h4>Make room<br>for your next idea.</h4><div class="study-tabs"><span class="active">My tasks</span><span>Notes</span><span>Deadlines</span></div><div class="task-row"><span class="task-check done">✓</span><span>Review database schema</span><b>Done</b></div><div class="task-row"><span class="task-check"></span><span>Build something useful</span><b class="today">Today</b></div><div class="task-row"><span class="task-check"></span><span>One more step forward</span><b>Next</b></div><div class="study-progress"><span>Small steps. Real progress.</span><div><i></i></div></div></div></div><span class="visual-caption" data-i="illustration">Minh họa giao diện · không phải ảnh chụp sản phẩm</span></div>
+        <div class="project-copy"><div class="project-kicker"><span data-i="productivityApp">DỰ ÁN CÁ NHÂN · FULL-STACK</span><span>TYPESCRIPT / WEB</span></div><h3>StudyTask<span class="title-dot">.</span></h3><p data-i="studyDescription">Ứng dụng quản lý việc học do mình tự phát triển toàn bộ: từ giao diện và API đến lưu trữ dữ liệu, giúp sinh viên theo dõi công việc hằng ngày.</p><ul class="project-highlights"><li data-i="studyFeature1">Dashboard tổng quan việc học</li><li data-i="studyFeature2">Quản lý todo, ghi chú và deadline</li><li data-i="studyFeature3">Angular kết nối API Express và MySQL</li></ul><div class="tags"><span>Angular</span><span>TypeScript</span><span>Express</span><span>MySQL</span></div><div class="project-links"><button class="text-link" data-project="study" data-i="caseStudy">Tìm hiểu dự án</button><span class="private-repo" data-i="privateRepo">Repository riêng tư</span></div></div>
+      </article>
+    </section>
+    <section class="about-section" id="about"><div class="wrap about-grid section"><div><p class="eyebrow" data-i="aboutLabel">BEHIND THE CODE</p><h2 data-i="aboutTitle">Một chút về<br>người viết code.</h2><div class="education"><span data-i="educationLabel">HỌC VẤN</span><strong data-i="university">Đại học Quy Nhơn</strong><p data-i="educationDescription">Công nghệ thông tin · Sinh viên năm 4</p></div></div><div class="about-copy"><p class="large-copy" data-i="aboutDescription">Mình là Tú, sinh viên Công nghệ thông tin với định hướng phát triển web. Mình học qua việc xây dựng sản phẩm và giải quyết những bài toán cụ thể.</p><p data-i="aboutMore">Từ các chức năng quản lý trong POS-Supermarket đến tự phát triển toàn bộ StudyTask, mình từng bước kết nối kiến thức về giao diện, backend và dữ liệu.</p><div class="research"><span class="research-mark">⌕</span><div><b data-i="researchTitle">Đang nghiên cứu · RAG</b><p data-i="researchDescription">Tìm hiểu Retrieval-Augmented Generation để phát triển đồ án.</p></div></div><a class="text-link" href="https://github.com/Tyone37" target="_blank" rel="noopener" data-i="exploreGithub">Khám phá trên GitHub</a></div></div></section>
+    <section class="skills wrap section" id="skills"><div class="section-head"><div><p class="eyebrow" data-i="skillsLabel">THE TOOLKIT</p><h2 data-i="skillsTitle">Công nghệ đi cùng sản phẩm.</h2></div><p data-i="skillsIntro">Nền tảng lập trình, công nghệ web<br>và công cụ trong quá trình phát triển.</p></div><div class="skill-grid"><div><span class="skill-icon">{ }</span><h3 data-i="languagesTitle">Ngôn ngữ</h3><p>Java · JavaScript · C#<br>HTML · CSS · SQL</p></div><div><span class="skill-icon">&lt;/&gt;</span><h3 data-i="webTitle">Công nghệ dự án</h3><p>Spring Boot · Spring Security<br>Angular · TypeScript<br>Express · MySQL</p></div><div><span class="skill-icon">✳</span><h3 data-i="toolsTitle">Công cụ & AI</h3><p>Git · GitHub<br>Codex · OpenCode<br>Antigravity · Harness</p></div></div></section>
+    <section class="contact wrap" id="contact"><div><p class="eyebrow" data-i="contactLabel">LET’S CONNECT</p><h2 data-i="contactTitle">Cùng xây dựng<br>điều hữu ích tiếp theo.</h2><p data-i="contactDescription">Mình đang tìm cơ hội phát triển ở vị trí Web Developer.</p><a class="contact-email" href="mailto:tunguyen01022005@gmail.com">tunguyen01022005@gmail.com</a></div><a href="mailto:tunguyen01022005@gmail.com" class="button primary" data-i="emailMe">Gửi email cho mình</a><span class="contact-watermark" aria-hidden="true">hello.</span></section>
+  </main>
+  <footer class="wrap footer"><a class="wordmark" href="#home">thanhtú<span class="title-dot">.</span></a><span data-i="footerText">Học qua từng dự án. Tiến bộ qua từng phiên bản.</span><a href="https://github.com/Tyone37" target="_blank" rel="noopener">GitHub / Tyone37</a><span>© 2026 Nguyễn Thanh Tú</span></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow" data-i="projectDetails">PROJECT NOTES</span><button id="close-dialog" aria-label="Đóng / Close">✕</button></div><h2 id="dialog-title"></h2><div id="dialog-body"></div></dialog>
+</body>
+</html>
